@@ -7,6 +7,7 @@ package com.smartcampus.config;
 import javax.ws.rs.ApplicationPath;
 import javax.ws.rs.core.Application;
 
+
 /**
  *
  * @author ASUS
